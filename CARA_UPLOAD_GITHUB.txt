@@ -1,0 +1,111 @@
+================================================================================
+    CARA UPLOAD PROJECT KE GITHUB - PANDUAN SINGKAT
+================================================================================
+
+LANGKAH CEPAT:
+================================================================================
+
+1. BUAT AKUN GITHUB
+   → https://github.com
+   → Sign up (gratis)
+
+2. BUAT REPOSITORY BARU
+   → Klik tombol "+" (New repository)
+   → Nama: fashion-classifier
+   → Public atau Private
+   → JANGAN centang "Initialize with README"
+   → Create repository
+
+3. BUKA TERMINAL DI FOLDER PROJECT
+   → cd C:\Users\pusbi\OneDrive\Desktop\FashionProject
+
+4. EXECUTE PERINTAH DI BAWAH (satu per satu):
+================================================================================
+
+git init
+git add .
+git commit -m "Initial commit: Fashion Classifier with CNN and UI"
+git remote add origin https://github.com/USERNAME/REPO-NAME.git
+git branch -M main
+git push -u origin main
+
+================================================================================
+PERHATIAN: Ganti USERNAME dan REPO-NAME dengan yang benar!
+
+Contoh:
+git remote add origin https://github.com/pusbi/fashion-classifier.git
+
+================================================================================
+
+5. LOGIN
+   → Username: username GitHub Anda
+   → Password: Personal Access Token (bukan password!)
+
+   Cara buat Personal Access Token:
+   → GitHub Settings → Developer settings
+   → Personal access tokens → Generate new token
+   → Copy token → Paste sebagai password
+
+6. TUNGGU SELESAI
+   → Proses upload akan berjalan
+   → File akan ter-upload ke GitHub
+
+7. CEK DI BROWSER
+   → Buka https://github.com/USERNAME/REPO-NAME
+   → Semua file sudah ada di sana!
+
+================================================================================
+FILE YANG AKAN DIUPLOAD:
+================================================================================
+
+✅ app.py - UI application
+✅ exploration.py - EDA script
+✅ train_model.py - Training script
+✅ predict.py - Prediction function
+✅ requirements.txt - Dependencies
+✅ README.md - Documentation
+✅ Semua file .md
+✅ train_df.csv & test_df.csv
+✅ top_10_categories.png
+
+❌ TIDAK DIUPLOAD (terlalu besar):
+❌ fashion_classifier_model.h5 (~500MB)
+❌ images/ folder (25,000+ images)
+❌ Training data besar lainnya
+
+================================================================================
+UNTUK UPDATE SETELAH ITU:
+================================================================================
+
+git add .
+git commit -m "Update: deskripsi perubahan"
+git push
+
+================================================================================
+TIPS:
+================================================================================
+
+💡 Commit sering-sering dengan pesan yang jelas
+💡 Jangan commit file besar (gunakan .gitignore)
+💡 Update README dengan info terbaru
+💡 Tambahkan screenshots
+💡 Gunakan branch untuk development
+
+================================================================================
+BANTUAN:
+================================================================================
+
+Jika ada error, lihat dokumentasi lengkap di:
+📄 SETUP_GITHUB.md
+
+Atau:
+🌐 https://docs.github.com
+
+================================================================================
+SELAMAT! 🎉
+================================================================================
+
+Setelah selesai, project Anda bisa dilihat oleh semua orang di GitHub!
+
+================================================================================
+

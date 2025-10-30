@@ -1,0 +1,197 @@
+================================================================================
+    CARA MENJALANKAN APLIKASI UI FASHION CLASSIFIER
+================================================================================
+
+Aplikasi sekarang sedang berjalan!
+
+================================================================================
+LANGKAH 1: BUKA BROWSER
+================================================================================
+
+1. Buka browser Anda (Chrome, Firefox, Edge, dll)
+
+2. Ketik atau paste URL berikut di address bar:
+   
+   http://127.0.0.1:7860
+   
+   ATAU
+   
+   http://localhost:7860
+
+3. Tekan Enter
+
+================================================================================
+LANGKAH 2: GUNAKAN APLIKASI
+================================================================================
+
+Setelah browser terbuka, Anda akan melihat:
+
+┌─────────────────────────────────────────────────────────┐
+│                                                         │
+│         👕 Fashion Category Classifier                  │
+│      Klasifikasi Otomatis Kategori Produk Fashion      │
+│                                                         │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  ℹ️ Cara Penggunaan:                                    │
+│  1. Upload gambar produk fashion Anda                   │
+│  2. Tunggu hasil prediksi                              │
+│  3. Lihat probabilitas untuk setiap kategori           │
+│                                                         │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  [Area Upload Gambar]     │  [Area Hasil Prediksi]    │
+│                            │                           │
+│  Upload Gambar Produk     │  Hasil Prediksi:          │
+│                            │  - Kategori               │
+│                            │  - Confidence             │
+│  [Klik atau drop file]    │                           │
+│                            │  Probabilitas Semua:      │
+│  🔍 Prediksi Kategori     │  - Apparel: XX%          │
+│                            │  - Footwear: XX%          │
+│  Status: ...              │  - ...                    │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+
+================================================================================
+LANGKAH 3: UPLOAD GAMBAR
+================================================================================
+
+1. Klik pada area "Upload Gambar Produk"
+
+2. Pilih file gambar dari komputer Anda
+   - Atau drag & drop gambar ke area tersebut
+
+3. Hasil prediksi akan muncul otomatis!
+
+4. Lihat informasi:
+   - Kategori Fashion yang diprediksi
+   - Confidence Score (%)
+   - Probabilitas untuk semua 5 kategori
+
+================================================================================
+TIP TESTING:
+================================================================================
+
+Untuk menguji aplikasi, coba upload gambar dari folder images/:
+
+1. Di browser, klik tombol "Choose File" atau "Browse"
+2. Navigasi ke folder: FashionProject/images/
+3. Pilih salah satu file .jpg (contoh: 15970.jpg)
+4. Klik "Open" atau "Pilih File"
+5. Hasil akan muncul otomatis!
+
+================================================================================
+MENU DI APLIKASI:
+================================================================================
+
+✅ Status Model
+   - Menampilkan apakah model sudah dilatih atau belum
+   - Jika belum: "⚠️ MODEL BELUM DILATIH - DEMO mode"
+   - Jika sudah: "✅ MODEL SIAP DIGUNAKAN"
+
+✅ 📁 Contoh Gambar dari Dataset
+   - Klik untuk melihat deskripsi kategori
+   - Collapsible accordion
+
+✅ Footer
+   - Informasi tentang model AI
+   - Dataset yang digunakan
+   - Credits
+
+================================================================================
+KATEGORI YANG BISA DIKLASIFIKASI:
+================================================================================
+
+📦 Apparel     - Pakaian (baju, celana, jacket, dll)
+📦 Footwear    - Sepatu, sandal, boots
+📦 Accessories - Topi, kacamata, aksesoris lainnya
+📦 Bags        - Tas, handbag, backpack
+📦 Watches     - Jam tangan
+
+================================================================================
+CATATAN PENTING:
+================================================================================
+
+⚠️ MODE DEMO (Model belum dilatih):
+   - Aplikasi tetap berfungsi
+   - Hasil prediksi adalah simulasi
+   - Cocok untuk testing UI
+
+✅ MODE TRAINED (Model sudah dilatih):
+   - Setelah menjalankan: python train_model.py
+   - Prediksi menggunakan AI yang sesungguhnya
+   - Hasil akurat berdasarkan training
+
+================================================================================
+MENGUBAH PORT (Jika diperlukan):
+================================================================================
+
+Jika port 7860 sudah digunakan:
+
+1. Edit file app.py
+2. Cari baris: ui.launch(server_port=7860)
+3. Ubah menjadi: ui.launch(server_port=7861)
+4. Restart aplikasi
+
+Atau cek port lain yang tersedia:
+python -m http.server 8000
+
+================================================================================
+MENGHENTIKAN APLIKASI:
+================================================================================
+
+Untuk menghentikan aplikasi UI:
+
+1. Kembali ke terminal/command prompt
+2. Tekan: Ctrl + C
+3. Konfirmasi (Y/N): Y
+
+Aplikasi akan berhenti dan browser akan disconnect.
+
+================================================================================
+SHARING ONLINE (Opsional):
+================================================================================
+
+Untuk share aplikasi ke orang lain secara online:
+
+1. Edit file app.py
+2. Cari: ui.launch(share=False)
+3. Ubah menjadi: ui.launch(share=True)
+4. Restart aplikasi
+5. Akan muncul URL publik yang bisa di-share!
+
+Contoh URL: https://xxxxx.gradio.live
+
+================================================================================
+TROUBLESHOOTING:
+================================================================================
+
+❌ Browser tidak terbuka otomatis?
+   → Buka manual: http://127.0.0.1:7860
+
+❌ Error: "Connection refused"?
+   → Pastikan aplikasi masih berjalan di terminal
+   → Check apakah port 7860 tersedia
+
+❌ Gambar tidak terupload?
+   → Pastikan format: JPG, PNG, atau JPEG
+   → Ukuran file < 10MB
+
+❌ Hasil prediksi tidak muncul?
+   → Refresh halaman (F5)
+   → Coba upload gambar lagi
+
+❌ Error: "Module not found"?
+   → Install dependencies: pip install -r requirements.txt
+
+================================================================================
+SELAMAT MENCOBA! 🎉
+================================================================================
+
+Proyek Fashion Classifier Anda sekarang sudah memiliki UI modern!
+
+Silakan explore dan test dengan berbagai gambar.
+
+================================================================================
+

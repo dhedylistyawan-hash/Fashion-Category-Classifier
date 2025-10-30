@@ -1,0 +1,86 @@
+================================================================================
+    CARA MENJALANKAN UI FASHION CLASSIFIER
+================================================================================
+
+🚀 LANGKAH MUDAH:
+
+1. Buka terminal di folder FashionProject
+2. Jalankan perintah:
+   
+   python app.py
+
+3. Browser akan otomatis terbuka di:
+   http://127.0.0.1:7860
+
+4. Upload gambar dan lihat hasil prediksi!
+
+================================================================================
+FITUR UI:
+================================================================================
+
+✅ Upload gambar dengan drag & drop
+✅ Prediksi otomatis (tanpa klik tombol)
+✅ Lihat probabilitas semua kategori
+✅ Interface modern dan user-friendly
+✅ Bekerja dalam mode DEMO (tanpa model)
+
+================================================================================
+KATEGORI YANG BISA DIKLASIFIKASI:
+================================================================================
+
+📦 Apparel        - Pakaian (baju, celana, jacket, dll)
+📦 Footwear       - Sepatu, sandal, boots
+📦 Accessories    - Topi, kacamata, dll
+📦 Bags           - Tas, handbag, backpack
+📦 Watches        - Jam tangan
+
+================================================================================
+CATATAN:
+================================================================================
+
+⚠️ Jika model belum dilatih:
+   - UI masih bisa digunakan
+   - Hasil dalam mode DEMO (simulasi)
+   - Untuk hasil akurat, jalankan pelatihan model
+
+✅ Jika model sudah dilatih:
+   - Pastikan file fashion_classifier_model.h5 ada
+   - UI akan otomatis menggunakan model yang dilatih
+
+================================================================================
+MENGUBAH PORT (Jika port 7860 sudah digunakan):
+================================================================================
+
+Edit file app.py, cari baris:
+    ui.launch(server_port=7860)
+
+Ubah menjadi:
+    ui.launch(server_port=7861)  # Atau port lain yang tersedia
+
+================================================================================
+SHARING ONLINE (Opsional):
+================================================================================
+
+Untuk share aplikasi secara online:
+- Edit app.py
+- Ubah: ui.launch(share=True)
+- Jalankan python app.py
+- Akan dapat URL publik untuk di-share
+
+================================================================================
+TROUBLESHOOTING:
+================================================================================
+
+Error: "Port already in use"
+→ Gunakan port lain atau tutup aplikasi yang menggunakan port tersebut
+
+Browser tidak terbuka
+→ Buka manual: http://127.0.0.1:7860
+
+Gambar tidak terupload
+→ Pastikan format JPG/PNG dan ukuran < 10MB
+
+================================================================================
+SELAMAT MENCOBA! 🎉
+================================================================================
+

@@ -1,0 +1,9 @@
+tensorflow==2.20.0
+pandas
+scikit-learn
+matplotlib
+opencv-python
+numpy
+pillow
+gradio==4.0.0
+
